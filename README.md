@@ -1,6 +1,6 @@
 # 🌀 Miasma Filter  
 **AI-Powered Real-Time Misinformation Detection for Live Streams**  
-_A project by Team ADROIT (GenAI Exchange Hackathon, Breakthrough Concept Award)_  
+ 
 
 ---
 
@@ -18,11 +18,7 @@ Traditional moderation tools **only flag static content after upload**, but by t
 
 ---
 ---
-## 🌍 Watch The Short Video Instead
 
-[![Watch the video](https://img.shields.io/badge/▶️-Watch%20Demo-red?style=for-the-badge)](https://drive.google.com/file/d/1DwVTprpMHwU5bLkEu20C5VB44fmE1Phq/view?usp=sharing)
-
----
 
 
 
@@ -171,6 +167,7 @@ This will start:
 
 ## 📜 License
 MIT License © 2025 Team ADROIT
+
 
 
 
